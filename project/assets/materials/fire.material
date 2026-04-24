@@ -1,0 +1,10 @@
+shader:
+  uuid: 6400860063539446878
+albedo:
+  uuid: 14224553623880955770
+  path: assets/textures/fire_textures/fire_1.png
+color: [1, 1, 1, 1]
+backFaceCulling: true
+specularValue: 0.5
+frontFaceCulling: false
+roughnessValue: 0.5

@@ -82,11 +82,19 @@ Entities:
   - Entity: 6516584055627870231
     Name: Sun
     Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9.526287, 6.1812816, 17.772644]
+      rotation: [0, 0, 0]
+      scale: [0.999998, 0.9999984, 0.9999987]
+      parent: 0
+      children:
+        []
     Canis::DirectionalLight:
       enabled: true
-      color: [0.7804233, 0.46660227, 0.72064793, 1]
+      color: [0.7240513, 0.27324513, 0.84927535, 1]
       intensity: 1
-      direction: [-0.4, -1, -0.25]
+      direction: [-0.6, -0.7, -0.5]
   - Entity: 1740662959170977074
     Name: GroundTile1
     Tag: ""
@@ -3347,7 +3355,7 @@ Entities:
     Canis::Transform:
       active: true
       position: [11, 0, 0]
-      rotation: [0, 0, 0]
+      rotation: [0, -0, 0]
       scale: [1, 1, 1]
       parent: 15749462100692830089
       children:
@@ -5058,24 +5066,17 @@ Entities:
       scale: [1, 1, 1]
       parent: 0
       children:
-        - 18374199501058982324
-        - 1644162528812997661
-        - 5683561381058209804
-        - 228991881164985487
-        - 18172828249372121867
-        - 15515259837117371305
-        - 6389022660603034168
-        - 12213475104760073427
-        - 11927052823335846752
+        - 7983178854162248331
+        - 9068730477386273660
   - Entity: 18374199501058982324
-    Name: Cube
+    Name: wood
     Tag: wood
     Canis::Transform:
       active: true
       position: [0, 0, 0]
       rotation: [0, 0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5087,14 +5088,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 1644162528812997661
-    Name: Cube1
+    Name: wood1
     Tag: wood
     Canis::Transform:
       active: true
       position: [1, 0, 0]
       rotation: [0, 0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5106,14 +5107,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 5683561381058209804
-    Name: Cube2
+    Name: wood2
     Tag: wood
     Canis::Transform:
       active: true
       position: [2, 0, 0]
       rotation: [0, 0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5125,14 +5126,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 228991881164985487
-    Name: Cube3
+    Name: wood3
     Tag: wood
     Canis::Transform:
       active: true
       position: [0, 0, 1]
       rotation: [0, 0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5144,14 +5145,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 18172828249372121867
-    Name: Cube4
+    Name: wood4
     Tag: wood
     Canis::Transform:
       active: true
       position: [1, 0, 1]
       rotation: [0, -0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5163,14 +5164,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 6389022660603034168
-    Name: Cube6
+    Name: wood6
     Tag: wood
     Canis::Transform:
       active: true
       position: [0, 0, 2]
       rotation: [0, -0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5182,14 +5183,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 15515259837117371305
-    Name: Cube5
+    Name: wood5
     Tag: wood
     Canis::Transform:
       active: true
       position: [2, 0, 1]
       rotation: [0, -0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5201,14 +5202,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 12213475104760073427
-    Name: Cube7
+    Name: wood7
     Tag: wood
     Canis::Transform:
       active: true
       position: [1, 0, 2]
       rotation: [0, -0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5220,14 +5221,14 @@ Entities:
       ModelAsset:
         uuid: 17154083321347000101
   - Entity: 11927052823335846752
-    Name: Cube8
+    Name: wood8
     Tag: wood
     Canis::Transform:
       active: true
       position: [2, 0, 2]
       rotation: [0, -0, 0]
       scale: [1, 1, 1]
-      parent: 4302595686449751001
+      parent: 7983178854162248331
       children:
         []
     Canis::Material:
@@ -5238,3 +5239,362 @@ Entities:
       color: [1, 1, 1, 1]
       ModelAsset:
         uuid: 17154083321347000101
+  - Entity: 7983178854162248331
+    Name: Floor
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        - 18374199501058982324
+        - 1644162528812997661
+        - 5683561381058209804
+        - 228991881164985487
+        - 18172828249372121867
+        - 15515259837117371305
+        - 6389022660603034168
+        - 12213475104760073427
+        - 11927052823335846752
+  - Entity: 9068730477386273660
+    Name: Fireplace
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        - 9591385553862948952
+        - 1450500189686220606
+        - 10949402389405412187
+        - 15699847158425337403
+        - 10376283461723544997
+        - 6295657109711719578
+        - 16430610330151718583
+        - 6921910860666443622
+        - 6324697064472192819
+        - 13826390052299847867
+        - 5656259930268730619
+        - 15330941201270940913
+  - Entity: 9591385553862948952
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 1, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1450500189686220606
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 1, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10949402389405412187
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 2, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15699847158425337403
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 2, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10376283461723544997
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 5, -1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6295657109711719578
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 3, -1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16430610330151718583
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 3, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6921910860666443622
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 3, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6324697064472192819
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 1, -1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13826390052299847867
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 2, -1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5656259930268730619
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 3, 0]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15330941201270940913
+    Name: Stone
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 4, -1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 9068730477386273660
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 18416418324748787292
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2526032856037637726
+    Name: Fire
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 1.6638597, 8.075799]
+      rotation: [-3.1415908, -0, 0]
+      scale: [0.9999957, 0.99999315, 0.99999315]
+      parent: 0
+      children:
+        - 11749969865557921957
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 12865593728546656592
+      MaterialSlots:
+        - uuid: 12865593728546656592
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 14816117620444291383
+  - Entity: 11749969865557921957
+    Name: Point Light
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, -0.26179323, -0.28667927]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2526032856037637726
+      children:
+        []
+    Canis::PointLight:
+      enabled: true
+      color: [0.90724635, 0.4406462, 0.21037596, 1]
+      intensity: 5
+      range: 5
+  - Entity: 13061830336509769128
+    Name: GrassSpawn
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 0
+      children:
+        []
+  - Entity: 18309518568873075471
+    Name: FlowerTest
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [-6, 0, 0]
+      rotation: [3.1415927, -0, 0]
+      scale: [1, 1, 1]
+      parent: 0
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 14750869416987226081
+      MaterialSlots:
+        - ~
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 6473578462729814710
+  - Entity: 18121503264959856223
+    Name: TallGrassTest
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [-6, 0, 2]
+      rotation: [3.1415927, -0, 0]
+      scale: [1, 1, 1]
+      parent: 0
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 2006814569273461724
+      MaterialSlots:
+        - ~
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 6473578462729814710
