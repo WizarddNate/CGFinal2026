@@ -1,0 +1,5240 @@
+Environment:
+  ClearColor: [0.38626686, 0.10652154, 0.7009804, 1]
+  SkyboxAsset:
+    uuid: 9041318343503679699
+Entities:
+  - Entity: 752832027556229489
+    Name: Camera
+    Tag: MainCamera
+    Canis::RectTransform:
+      active: true
+      position: [0, 0]
+      size: [32, 32]
+      scale: [1, 1]
+      anchorMin: [0.5, 0.5]
+      anchorMax: [0.5, 0.5]
+      pivot: [0.5, 0.5]
+      originOffset: [0, 0]
+      depth: 0
+      rotation: 0
+      rotationOriginOffset: [0, 0]
+      parent: 0
+      children:
+        []
+    Canis::Transform:
+      active: true
+      position: [-0.06812701, 8.185579, 14.378706]
+      rotation: [-0.8726634, -0.78539705, 0]
+      scale: [0.9999999, 0.99999994, 0.99999976]
+      parent: 0
+      children:
+        []
+    Canis::Camera:
+      primary: true
+      fovDegrees: 60
+      nearClip: 0.1
+      farClip: 1000
+  - Entity: 6472571455348386623
+    Name: Ground
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 0
+      children:
+        - 2686671199979901219
+        - 678032193361281239
+        - 2802182525020999244
+        - 1425902833467007744
+        - 12611101424506369840
+        - 17142504925963810452
+        - 1470553872093693353
+        - 10654615640760114047
+        - 2735509890498450852
+        - 4965880037611674970
+        - 15749462100692830089
+        - 18307328228381528015
+        - 14649933573643905447
+        - 14788939689360434075
+        - 15618722273449821608
+        - 16327549518441896337
+  - Entity: 163185490101087242
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6516584055627870231
+    Name: Sun
+    Tag: ""
+    Canis::DirectionalLight:
+      enabled: true
+      color: [0.7804233, 0.46660227, 0.72064793, 1]
+      intensity: 1
+      direction: [-0.4, -1, -0.25]
+  - Entity: 1740662959170977074
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15953923423733450263
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13780363060662324066
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4027696549448697087
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13104214737469569416
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13096167893796897390
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6404910280674254810
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6131527647065942426
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3251548813926887514
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 689753478412054807
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2686671199979901219
+    Name: Row0
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 163185490101087242
+        - 1740662959170977074
+        - 15953923423733450263
+        - 13780363060662324066
+        - 4027696549448697087
+        - 13104214737469569416
+        - 13096167893796897390
+        - 6404910280674254810
+        - 6131527647065942426
+        - 3251548813926887514
+        - 689753478412054807
+        - 3069506263223596988
+        - 423803078751194708
+        - 9517060581895894100
+        - 3052702717567818833
+        - 13959203260516369609
+  - Entity: 678032193361281239
+    Name: Row1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 1]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 6896927552004990777
+        - 4826434541286607950
+        - 17026168921121088251
+        - 6972599406256901412
+        - 5945848964845201767
+        - 13531586995269626139
+        - 6522473361070638109
+        - 8689347916434808864
+        - 13671362719894440550
+        - 17415505068380346733
+        - 677031645308712755
+        - 10287315151876937530
+        - 10254890380167597831
+        - 5674434784998117604
+        - 6855482890830986915
+        - 13766588727408274304
+  - Entity: 6896927552004990777
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4826434541286607950
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17026168921121088251
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6972599406256901412
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5945848964845201767
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13531586995269626139
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6522473361070638109
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8689347916434808864
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13671362719894440550
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17415505068380346733
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 677031645308712755
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10287315151876937530
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10254890380167597831
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5674434784998117604
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6855482890830986915
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13766588727408274304
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 678032193361281239
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2802182525020999244
+    Name: Row2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 2]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 13411285094149845291
+        - 5885048345718361345
+        - 18421608722508395594
+        - 2784838470824839052
+        - 12959522385035352677
+        - 15817133768697508788
+        - 17303744088585879458
+        - 1330980354016050678
+        - 8225675135513018579
+        - 5211888614672301175
+        - 2495414334522783003
+        - 316758886604928015
+        - 16772014390944399742
+        - 5798472226694847747
+        - 15304466394482181437
+        - 5004139967741327576
+  - Entity: 13411285094149845291
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5885048345718361345
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 18421608722508395594
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2784838470824839052
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12959522385035352677
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15817133768697508788
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17303744088585879458
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1330980354016050678
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8225675135513018579
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5211888614672301175
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2495414334522783003
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 316758886604928015
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16772014390944399742
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5798472226694847747
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15304466394482181437
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5004139967741327576
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2802182525020999244
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1425902833467007744
+    Name: Row3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 3]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 10573097310708913976
+        - 12114576014763720178
+        - 18027323136440648575
+        - 12723270143334862670
+        - 3924171302614000634
+        - 17212155299197218207
+        - 16384807074458855173
+        - 5753152489843530247
+        - 3253473399708117187
+        - 6967538161026127036
+        - 112567630026671123
+        - 625525560786292147
+        - 15395290689188436030
+        - 8969403027923291744
+        - 17637506625670389837
+        - 1455569273015570709
+  - Entity: 10573097310708913976
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12114576014763720178
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 18027323136440648575
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12723270143334862670
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3924171302614000634
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17212155299197218207
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16384807074458855173
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5753152489843530247
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3253473399708117187
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6967538161026127036
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 112567630026671123
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 625525560786292147
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15395290689188436030
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8969403027923291744
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17637506625670389837
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1455569273015570709
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1425902833467007744
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12611101424506369840
+    Name: Row4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 4]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 12209443720226710494
+        - 8352589083545190233
+        - 13182854298539326816
+        - 17267623426956339591
+        - 6571192187876080259
+        - 1690404288641801720
+        - 14328864820475832385
+        - 4773317108018923681
+        - 8194015110994488413
+        - 17452334776119770647
+        - 18330287282165854749
+        - 1336797433010501688
+        - 12402739565146475624
+        - 17750235286962811661
+        - 7952189740588830207
+        - 6692918408094674238
+  - Entity: 12209443720226710494
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8352589083545190233
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13182854298539326816
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17267623426956339591
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6571192187876080259
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1690404288641801720
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14328864820475832385
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4773317108018923681
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8194015110994488413
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17452334776119770647
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 18330287282165854749
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1336797433010501688
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12402739565146475624
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17750235286962811661
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7952189740588830207
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6692918408094674238
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 12611101424506369840
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17142504925963810452
+    Name: Row5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 5]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 11488397868038034866
+        - 2242330087708012582
+        - 6336255711628468967
+        - 1727441687504485829
+        - 13344998421481873038
+        - 10184424322870501729
+        - 10796323188322243698
+        - 820497909796147296
+        - 17915439082426439535
+        - 8638961152970972666
+        - 6838835144142473119
+        - 13286846304360628055
+        - 14920068151525410555
+        - 13253273737270495221
+        - 16319586698406871828
+        - 11404758825452263777
+  - Entity: 11488397868038034866
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2242330087708012582
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6336255711628468967
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1727441687504485829
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13344998421481873038
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10184424322870501729
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10796323188322243698
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 820497909796147296
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17915439082426439535
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8638961152970972666
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6838835144142473119
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13286846304360628055
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14920068151525410555
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13253273737270495221
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16319586698406871828
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11404758825452263777
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 17142504925963810452
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1470553872093693353
+    Name: Row6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 6]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 2876072137840103735
+        - 8442471486600768075
+        - 5423439750697772665
+        - 5656467873171065813
+        - 12995583716954686279
+        - 799304735661978509
+        - 14468859680529511078
+        - 2759745446931696857
+        - 7334268358200371319
+        - 13045322912833331685
+        - 14507006838515368768
+        - 13957377867709651412
+        - 6024929767702683269
+        - 2608028573668092755
+        - 2519540894016620897
+        - 11487051283306932993
+  - Entity: 2876072137840103735
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8442471486600768075
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5423439750697772665
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5656467873171065813
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12995583716954686279
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 799304735661978509
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14468859680529511078
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2759745446931696857
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7334268358200371319
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13045322912833331685
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14507006838515368768
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13957377867709651412
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6024929767702683269
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2608028573668092755
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2519540894016620897
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11487051283306932993
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 1470553872093693353
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10654615640760114047
+    Name: Row7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 7]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 16568272427409151767
+        - 10366471673568335544
+        - 12248799611807844446
+        - 12080097794324832724
+        - 13561333586172469329
+        - 177149970587855890
+        - 5515847216001232567
+        - 3068623419370457095
+        - 10983177410062344098
+        - 16437131214199386876
+        - 16619231814134162673
+        - 8061731407722330111
+        - 9945810566201461805
+        - 76583154196711990
+        - 10260620690299363248
+        - 16538005083442724247
+  - Entity: 16568272427409151767
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10366471673568335544
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12248799611807844446
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12080097794324832724
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13561333586172469329
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 177149970587855890
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5515847216001232567
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3068623419370457095
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10983177410062344098
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16437131214199386876
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16619231814134162673
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8061731407722330111
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 9945810566201461805
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 76583154196711990
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10260620690299363248
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16538005083442724247
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 10654615640760114047
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2735509890498450852
+    Name: Row8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 8]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 17514948915605841658
+        - 9680982246748143766
+        - 12933674513631517371
+        - 5239541019981653094
+        - 15839030753073105144
+        - 7265576575594024476
+        - 5896289230760328007
+        - 1076228052705016430
+        - 13373879390440366576
+        - 9279137873770682447
+        - 4761224732703320427
+  - Entity: 17514948915605841658
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 9680982246748143766
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12933674513631517371
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5239541019981653094
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15839030753073105144
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7265576575594024476
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5896289230760328007
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1076228052705016430
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13373879390440366576
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 9279137873770682447
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4761224732703320427
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2735509890498450852
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4965880037611674970
+    Name: Row9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 9]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 6670113574948079669
+        - 12415827685204345617
+        - 16319521454836897318
+        - 4176703421493325965
+        - 10836378587362129742
+        - 1971106159529877310
+        - 3889914795130126415
+        - 16953768893638576687
+        - 10021876258341224311
+        - 16638478991175171986
+        - 17401682473692014631
+  - Entity: 6670113574948079669
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12415827685204345617
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16319521454836897318
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4176703421493325965
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10836378587362129742
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1971106159529877310
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3889914795130126415
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16953768893638576687
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10021876258341224311
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16638478991175171986
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17401682473692014631
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4965880037611674970
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15749462100692830089
+    Name: Row10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 10]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 1494031725429852334
+        - 7289579910163593012
+        - 17096625541343657572
+        - 12307370354034528332
+        - 5421154176974264351
+        - 851522876061059954
+        - 1130420651575866746
+        - 1870726355527876727
+        - 17183051292034505409
+        - 14173613455787102670
+        - 7322512980670584674
+  - Entity: 1494031725429852334
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7289579910163593012
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3069506263223596988
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 423803078751194708
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 9517060581895894100
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3052702717567818833
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13959203260516369609
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 2686671199979901219
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17096625541343657572
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12307370354034528332
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5421154176974264351
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 851522876061059954
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1130420651575866746
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1870726355527876727
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17183051292034505409
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14173613455787102670
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7322512980670584674
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15749462100692830089
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 18307328228381528015
+    Name: Row11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 11]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 2859881662990523631
+        - 10700225389213003858
+        - 413350424894491902
+        - 13530393066896137848
+        - 12911008646537605412
+        - 1505312504026471006
+        - 9889599033029650102
+        - 12592710165722063035
+        - 11347275480756032785
+        - 2925169264134340519
+        - 18173962054904177843
+        - 1287621898677456062
+        - 861361144964905807
+        - 12984328000427572497
+        - 17414933350632387238
+        - 3178438094635860936
+  - Entity: 2859881662990523631
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10700225389213003858
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 413350424894491902
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13530393066896137848
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12911008646537605412
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1505312504026471006
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 9889599033029650102
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12592710165722063035
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11347275480756032785
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2925169264134340519
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 18173962054904177843
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1287621898677456062
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 861361144964905807
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12984328000427572497
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17414933350632387238
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3178438094635860936
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 18307328228381528015
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14649933573643905447
+    Name: Row12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 12]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 6220531047203000033
+        - 8698149936247538677
+        - 3476752291426142873
+        - 6833965680304933820
+        - 2113850027163517884
+        - 12326447192057954798
+        - 1280029482633848422
+        - 4089161233277230712
+        - 9576651186138211821
+        - 6130194236026898404
+        - 17143618277797976655
+        - 12542196470009456248
+        - 13385747591676066875
+        - 1174840719446377692
+        - 10553041479745417169
+        - 15146324301446886236
+  - Entity: 6220531047203000033
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8698149936247538677
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3476752291426142873
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6833965680304933820
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2113850027163517884
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12326447192057954798
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1280029482633848422
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4089161233277230712
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 9576651186138211821
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6130194236026898404
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17143618277797976655
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12542196470009456248
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13385747591676066875
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1174840719446377692
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10553041479745417169
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15146324301446886236
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14649933573643905447
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14788939689360434075
+    Name: Row13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 13]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 17384917448508454570
+        - 8904903704486313611
+        - 12095602804770171253
+        - 6976670272359807020
+        - 16734465873227347899
+        - 13203081268542546040
+        - 2521001337322056808
+        - 12304849654731763792
+        - 6188783058250738228
+        - 1203371468301467866
+        - 11045615354723228315
+        - 14872222767435895167
+        - 3340328113067227321
+        - 16948397076298428193
+        - 3337557362093511499
+        - 10945372356784284218
+  - Entity: 17384917448508454570
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8904903704486313611
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12095602804770171253
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6976670272359807020
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16734465873227347899
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13203081268542546040
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2521001337322056808
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12304849654731763792
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6188783058250738228
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1203371468301467866
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11045615354723228315
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14872222767435895167
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3340328113067227321
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16948397076298428193
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3337557362093511499
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10945372356784284218
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 14788939689360434075
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15618722273449821608
+    Name: Row14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 14]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 9172599065416715314
+        - 16329908992217948712
+        - 7700511113365610565
+        - 5419566092261542349
+        - 6402542655393171559
+        - 11602666631794119206
+        - 5863731080202786642
+        - 11885153594439576831
+        - 1339722987723448950
+        - 6104203393880027953
+        - 7007189613389340278
+        - 14402913508184474358
+        - 8244384036118131440
+        - 1205189803936545994
+        - 15710976438908416029
+        - 407696579757680417
+  - Entity: 9172599065416715314
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16329908992217948712
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7700511113365610565
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5419566092261542349
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6402542655393171559
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11602666631794119206
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5863731080202786642
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11885153594439576831
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1339722987723448950
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6104203393880027953
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 7007189613389340278
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14402913508184474358
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 8244384036118131440
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1205189803936545994
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15710976438908416029
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 407696579757680417
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 15618722273449821608
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16327549518441896337
+    Name: Row15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 15]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 6472571455348386623
+      children:
+        - 12477172870773888024
+        - 13254110379646985977
+        - 1887260920295840793
+        - 15966745428701996909
+        - 556410319087218912
+        - 16325193919446099851
+        - 1616747859364948025
+        - 3336968270138675410
+        - 13335939254473779546
+        - 14082846850695650445
+        - 2193489822664752885
+        - 489671553595528555
+        - 10230963772924491472
+        - 17169036627936208268
+        - 3324471063140106700
+        - 15147087200653642813
+  - Entity: 12477172870773888024
+    Name: GroundTile
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13254110379646985977
+    Name: GroundTile1
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1887260920295840793
+    Name: GroundTile2
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15966745428701996909
+    Name: GroundTile3
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [3, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 556410319087218912
+    Name: GroundTile4
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [4, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 16325193919446099851
+    Name: GroundTile5
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [5, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1616747859364948025
+    Name: GroundTile6
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [6, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3336968270138675410
+    Name: GroundTile7
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [7, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 13335939254473779546
+    Name: GroundTile8
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 14082846850695650445
+    Name: GroundTile9
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [9, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 2193489822664752885
+    Name: GroundTile10
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 489671553595528555
+    Name: GroundTile11
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [11, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 10230963772924491472
+    Name: GroundTile12
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [12, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 17169036627936208268
+    Name: GroundTile13
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [13, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 3324471063140106700
+    Name: GroundTile14
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15147087200653642813
+    Name: GroundTile15
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [10, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 16327549518441896337
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 4172645230642714947
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 4302595686449751001
+    Name: House
+    Tag: ""
+    Canis::Transform:
+      active: true
+      position: [8, 0, 8]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 0
+      children:
+        - 18374199501058982324
+        - 1644162528812997661
+        - 5683561381058209804
+        - 228991881164985487
+        - 18172828249372121867
+        - 15515259837117371305
+        - 6389022660603034168
+        - 12213475104760073427
+        - 11927052823335846752
+  - Entity: 18374199501058982324
+    Name: Cube
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [0, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 1644162528812997661
+    Name: Cube1
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [1, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 5683561381058209804
+    Name: Cube2
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [2, 0, 0]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 228991881164985487
+    Name: Cube3
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [0, 0, 1]
+      rotation: [0, 0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 18172828249372121867
+    Name: Cube4
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [1, 0, 1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 6389022660603034168
+    Name: Cube6
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [0, 0, 2]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 15515259837117371305
+    Name: Cube5
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [2, 0, 1]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 12213475104760073427
+    Name: Cube7
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [1, 0, 2]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
+  - Entity: 11927052823335846752
+    Name: Cube8
+    Tag: wood
+    Canis::Transform:
+      active: true
+      position: [2, 0, 2]
+      rotation: [0, -0, 0]
+      scale: [1, 1, 1]
+      parent: 4302595686449751001
+      children:
+        []
+    Canis::Material:
+      color: [1, 1, 1, 1]
+      MaterialAsset:
+        uuid: 13447207799584349013
+    Canis::Model:
+      color: [1, 1, 1, 1]
+      ModelAsset:
+        uuid: 17154083321347000101
